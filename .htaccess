@@ -1,0 +1,11 @@
+RewriteEngine on
+
+RewriteRule ^home$ media.php?module=home [L]
+RewriteRule ^login\.html$ login.php?module=login [L]
+RewriteRule ^guru$ baca_view.php?module=guru [L]
+RewriteRule ^jurusan$ baca_view.php?module=jurusan [L]
+RewriteRule ^kegiatan$ baca_view.php?module=kegiatan [L]
+RewriteRule ^info$ baca_view.php?module=info [L]
+RewriteRule ^learning$ baca_view.php?module=learning [L]
+
+Options All -Indexes

@@ -1,0 +1,13 @@
+<a href="" class="button">Button</a>
+<a href="" class="button add">Add</a>
+<a href="" class="button edit">Edit</a>
+<a href="" class="button delete">Delete</a>
+<a href="" class="button save">Save</a>
+<a href="" class="button email">Send email</a>
+<a href="" class="button like">Like</a>
+<a href="" class="button next">Next</a>
+<a href="" class="button star">Favourite</a>
+<a href="" class="button spark">Spark</a>
+<a href="" class="button play">Play</a>
+<a href="" class="button tw">Follow me</a>
+<a href="" class="button fb">Become a fan</a>

@@ -1,0 +1,14 @@
+# Config & database
+config/
+database/
+file_backup_database/
+
+# File besar / exe
+*.exe
+
+# OS / logs
+Thumbs.db
+.DS_Store
+*.log
+cache/
+tmp/

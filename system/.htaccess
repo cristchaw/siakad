@@ -1,0 +1,22 @@
+RewriteEngine on
+
+RewriteRule ^home$ media.php?module=home [L]
+
+RewriteRule ^kategori\.html$ media.php?module=kategori&id=$1 [L]
+RewriteRule ^berita\.html$ media.php?module=berita&id=$1 [L]
+RewriteRule ^jurusan\.html$ media.php?module=jurusan&id=$1 [L]
+RewriteRule ^kelas\.html$ media.php?module=kelas&id=$1 [L]
+RewriteRule ^mapel\.html$ media.php?module=mapel&id=$1 [L]
+RewriteRule ^alumni\.html$ media.php?module=alumni&id=$1 [L]
+RewriteRule ^karyawan\.html$ media.php?module=karyawan&id=$1 [L]
+RewriteRule ^learning\.html$ media.php?module=learning&id=$1 [L]
+RewriteRule ^siswa\.html$ media.php?module=siswa&id=$1 [L]
+RewriteRule ^detail_kelas\.html$ media.php?module=detail_kelas&id=$1 [L]
+RewriteRule ^jadwal\.html$ media.php?module=jadwal&id=$1 [L]
+RewriteRule ^khs\.html$ media.php?module=khs&id=$1 [L]
+RewriteRule ^data_guru\.html$ media.php?module=data_guru&id=$1 [L]
+RewriteRule ^data_siswa\.html$ media.php?module=data_siswa&id=$1 [L]
+RewriteRule ^khs_siswa\.html$ media.php?module=khs_siswa&id=$1 [L]
+RewriteRule ^nilai_siswa\.html$ media.php?module=nilai_siswa&id=$1 [L]
+RewriteRule ^user\.html$ media.php?module=user&id=$1 [L]
+Options All -Indexes
